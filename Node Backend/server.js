@@ -6,6 +6,7 @@ require("dotenv").config();
 
 const {
     investigateIndicator
+    const { calculateRisk } = require("./riskEngine");
 } = require("./intelligence");
 
 const app = express();
@@ -37,13 +38,16 @@ app.post("/api/investigate", async (req, res) => {
             });
         }
 
-        const result = await investigateIndicator(indicator);
+       const result = await investigateIndicator(indicator);
 
-        return res.json({
-            success: true,
-            project: "CYBER YODDHA",
-            result
-        });
+const risk = calculateRisk(result.intelligence);
+
+       return res.json({
+    success: true,
+    project: "CYBER YODDHA",
+    result,
+    risk
+});
 
     } catch (error) {
         return res.status(400).json({

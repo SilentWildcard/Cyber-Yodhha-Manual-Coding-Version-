@@ -1,0 +1,19 @@
+{
+  "name": "cyber-yoddha",
+  "version": "1.0.0",
+  "description": "CYBER YODDHA - Autonomous Cyber Threat Intelligence Agent",
+  "main": "Node Backend/server.js",
+  "scripts": {
+    "start": "node \"Node Backend/server.js\"",
+    "dev": "nodemon \"Node Backend/server.js\""
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
